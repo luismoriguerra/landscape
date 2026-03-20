@@ -1,0 +1,11 @@
+landscape:
+  - category: Members
+    subcategories:
+      - subcategory: Silver Membership
+        items:
+          - name: Blecon Ltd
+            homepage_url: ""
+            logo: https://lf-master-organization-logos-prod.s3.us-east-2.amazonaws.com/blecon-ltd.svg
+            crunchbase: ""
+            extra:
+              country: United Kingdom
