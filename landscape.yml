@@ -1,0 +1,11 @@
+landscape:
+  - category: Members
+    subcategories:
+      - subcategory: Silver Membership
+        items:
+          - name: LightSeek Foundation
+            homepage_url: ""
+            logo: https://lf-master-organization-logos-prod.s3.us-east-2.amazonaws.com/lightseek-foundation.svg
+            crunchbase: ""
+            extra:
+              country: United States
