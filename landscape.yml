@@ -1,0 +1,11 @@
+landscape:
+  - category: Members
+    subcategories:
+      - subcategory: Associate Membership
+        items:
+          - name: Messiah University
+            homepage_url: ""
+            logo: https://lf-platform-documents-prod.s3.amazonaws.com/messiah_university_1772628735423_0014100000Te0NxAAJ.svg
+            crunchbase: ""
+            extra:
+              country: United States
