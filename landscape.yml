@@ -1,0 +1,11 @@
+landscape:
+  - category: Members
+    subcategories:
+      - subcategory: Silver Membership
+        items:
+          - name: Emmi AI
+            homepage_url: ""
+            logo: https://lf-master-organization-logos-prod.s3.us-east-2.amazonaws.com/emmi-ai.svg
+            crunchbase: ""
+            extra:
+              country: Austria
